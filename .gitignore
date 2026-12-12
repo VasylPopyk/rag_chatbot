@@ -1,0 +1,31 @@
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Generated vector index artifacts (rebuilt via ingest.py / run.py)
+index.json
+index.npy
+metadata.json
+
+# Course handouts / local scratch files
+task.docx
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
